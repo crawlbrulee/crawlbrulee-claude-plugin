@@ -37,6 +37,15 @@ the same skills for Cursor, Codex, Gemini and other skills-aware agents live in
 [crawlbrulee-skills](https://github.com/crawlbrulee/crawlbrulee-skills). report a problem with a
 skill there too.
 
+## what gets sent, and where
+
+- the mcp server connection, and the curl, cli and sdk examples in the skills, send your requests (the url and the options you pick) to the crawlbrulee api, `https://api.crawlbrulee.com`, with your sign-in or your api key.
+- the sign-in for the mcp server runs on `https://dashboard.crawlbrulee.com`.
+- screenshots and pdfs come back as signed links on `cdn.crawlbrulee.com` that expire 24 hours after the scrape.
+- the api runs on EU servers. we keep scrape, map and screenshot results only so caching works, and delete them no later than 90 days after they're created.
+
+[privacy policy](https://crawlbrulee.com/legal/privacy-policy) · [data processing agreement](https://crawlbrulee.com/legal/dpa)
+
 ## docs
 
 [crawlbrulee.com/docs](https://crawlbrulee.com/docs) · [hosted mcp server](https://crawlbrulee.com/docs/mcp/hosted)
