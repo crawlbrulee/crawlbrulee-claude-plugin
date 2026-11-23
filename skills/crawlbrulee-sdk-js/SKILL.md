@@ -15,9 +15,7 @@ this skill is the client surface. for what the api actually does — extract for
 
 ## install & construct
 
-```bash
-npm install @crawlbrulee/sdk   # or pnpm add / yarn add
-```
+your user installs `@crawlbrulee/sdk` from npm themselves, with the steps at <https://crawlbrulee.com/docs/sdks/javascript-typescript#install>.
 
 ```ts
 import { Crawlbrulee } from '@crawlbrulee/sdk'

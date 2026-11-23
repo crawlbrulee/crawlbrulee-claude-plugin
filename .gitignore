@@ -3,8 +3,10 @@
 .DS_Store
 
 # maintainer-only agent wiring, kept out of the repo on purpose: the plugin
-# directory reads every tracked file as part of the plugin, and refuses one
-# with a symbolic link in it (.claude/skills is a link)
+# directory accepts these files only from Verified organizations. CLAUDE.md
+# is a local file with the line @CONTRIBUTING.md
 .agents/
 .claude/
+AGENTS.md
+CLAUDE.md
 CLAUDE.local.md

@@ -15,9 +15,7 @@ this skill is the client surface. for what the api actually does — extract for
 
 ## install & construct
 
-```bash
-pip install crawlbrulee   # or: uv add crawlbrulee
-```
+your user installs `crawlbrulee` from PyPI themselves, with the steps at <https://crawlbrulee.com/docs/sdks/python#install>.
 
 ```python
 from crawlbrulee import Crawlbrulee, ScrapeExtract
