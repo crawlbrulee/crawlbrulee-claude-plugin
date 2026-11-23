@@ -1,8 +1,8 @@
 {
   "name": "crawlbrulee",
   "displayName": "crawlbrulee",
-  "version": "1.6.1",
-  "description": "EU-native web scraping for AI agents. one call turns any url into clean markdown, screenshots, metadata and links, or just the values you name by CSS selector, processed fully in the EU.",
+  "version": "2.0.0",
+  "description": "web scraping for AI agents, built by an EU company. turn any web page into clean markdown, a screenshot, a pdf or just the values you name, list a site's pages, and find the ones that changed.",
   "author": {
     "name": "crawlbrulee",
     "url": "https://crawlbrulee.com"
@@ -13,8 +13,6 @@
   "keywords": [
     "web-scraping",
     "scraping",
-    "eu",
-    "gdpr",
     "ai-agents",
     "mcp",
     "markdown",
@@ -24,7 +22,7 @@
   ],
   "mcpServers": "./.mcp.json",
   "documentationUrl": "https://crawlbrulee.com/docs",
-  "supportUrl": "https://github.com/crawlbrulee/crawlbrulee-skills/issues",
+  "supportUrl": "https://github.com/crawlbrulee/crawlbrulee-claude-plugin/issues",
   "privacyPolicyUrl": "https://crawlbrulee.com/legal/privacy-policy",
   "termsOfServiceUrl": "https://crawlbrulee.com/legal/terms-and-conditions"
 }
