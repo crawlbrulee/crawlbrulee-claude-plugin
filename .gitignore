@@ -1,0 +1,10 @@
+# editor + os
+.idea/
+.DS_Store
+
+# maintainer-only agent wiring, kept out of the repo on purpose: the plugin
+# directory reads every tracked file as part of the plugin, and refuses one
+# with a symbolic link in it (.claude/skills is a link)
+.agents/
+.claude/
+CLAUDE.local.md
