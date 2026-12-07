@@ -2,7 +2,7 @@
 
 [![license](https://img.shields.io/badge/license-Apache--2.0-blue?style=flat-square)](./LICENSE)
 
-**web scraping for AI agents & developers, built by an EU company.**
+**web scraping for AI agents & developers.**
 
 the [crawlbrulee](https://crawlbrulee.com) plugin for Claude Code and Cowork. one call turns any
 url into clean markdown, screenshots, metadata and links, or just the values you name by css

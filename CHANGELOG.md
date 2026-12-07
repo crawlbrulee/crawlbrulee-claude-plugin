@@ -4,6 +4,11 @@ all notable changes to the crawlbrulee plugin for Claude are documented here. up
 version followed the `crawlbrulee-skills` release whose skills it carried. from 2.0.0 the plugin
 has its own skills and its own version.
 
+## 2.0.1 (2026-12-07)
+
+- the description and the readme say only what the plugin does.
+- the plugin icon moved to `.claude-plugin/icon.png`, where the directory looks for it.
+
 ## 2.0.0 (2026-11-23)
 
 - the plugin now has its own skills, written for the connected tools: **crawlbrulee** (the seven
