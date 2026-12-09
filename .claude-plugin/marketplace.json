@@ -11,7 +11,7 @@
       "displayName": "crawlbrulee",
       "source": "./",
       "description": "web scraping for AI agents. turn any web page into clean markdown, a screenshot, a pdf or just the values you name, list a site's pages, and find the ones that changed.",
-      "version": "2.0.1",
+      "version": "2.0.2",
       "author": {
         "name": "crawlbrulee",
         "url": "https://crawlbrulee.com"

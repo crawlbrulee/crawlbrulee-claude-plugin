@@ -4,10 +4,14 @@ all notable changes to the crawlbrulee plugin for Claude are documented here. up
 version followed the `crawlbrulee-skills` release whose skills it carried. from 2.0.0 the plugin
 has its own skills and its own version.
 
+## 2.0.2 (2026-12-09)
+
+- the changelog says only what changed in the plugin.
+
 ## 2.0.1 (2026-12-07)
 
 - the description and the readme say only what the plugin does.
-- the plugin icon moved to `.claude-plugin/icon.png`, where the directory looks for it.
+- the plugin icon moved to the folder where the directory looks for it.
 
 ## 2.0.0 (2026-11-23)
 
@@ -17,8 +21,7 @@ has its own skills and its own version.
 - the ten developer skills (the api, the cli, the sdks, the local mcp server) are gone from the
   plugin. they stay in [crawlbrulee-skills](https://github.com/crawlbrulee/crawlbrulee-skills),
   for agents that write code against the api.
-- the description no longer names where data is processed. it says who builds the plugin: an EU
-  company.
+- the description says what the plugin does.
 
 ## 1.6.1 (2026-11-23)
 
