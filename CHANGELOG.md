@@ -4,6 +4,11 @@ all notable changes to the crawlbrulee plugin for Claude are documented here. up
 version followed the `crawlbrulee-skills` release whose skills it carried. from 2.0.0 the plugin
 has its own skills and its own version.
 
+## 2.0.3 (2026-12-11)
+
+- the homepage and documentation links point to the hosted mcp server docs.
+- the readme links only to the hosted mcp server docs and the privacy policy.
+
 ## 2.0.2 (2026-12-09)
 
 - the changelog says only what changed in the plugin.
@@ -19,8 +24,8 @@ has its own skills and its own version.
   tools, what they cost and their errors), and three task skills: **screenshot-a-page**,
   **find-changed-pages** and **pull-values-from-a-page**.
 - the ten developer skills (the api, the cli, the sdks, the local mcp server) are gone from the
-  plugin. they stay in [crawlbrulee-skills](https://github.com/crawlbrulee/crawlbrulee-skills),
-  for agents that write code against the api.
+  plugin. they stay in the `crawlbrulee-skills` repository, for agents that write code against
+  the api.
 - the description says what the plugin does.
 
 ## 1.6.1 (2026-11-23)

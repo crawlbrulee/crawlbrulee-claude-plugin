@@ -1,13 +1,13 @@
 {
   "name": "crawlbrulee",
   "displayName": "crawlbrulee",
-  "version": "2.0.2",
+  "version": "2.0.3",
   "description": "web scraping for AI agents. turn any web page into clean markdown, a screenshot, a pdf or just the values you name, list a site's pages, and find the ones that changed.",
   "author": {
     "name": "crawlbrulee",
-    "url": "https://crawlbrulee.com"
+    "url": "https://crawlbrulee.com/docs/mcp/hosted"
   },
-  "homepage": "https://crawlbrulee.com",
+  "homepage": "https://crawlbrulee.com/docs/mcp/hosted",
   "repository": "https://github.com/crawlbrulee/crawlbrulee-claude-plugin",
   "license": "Apache-2.0",
   "keywords": [
@@ -21,7 +21,7 @@
     "web-data"
   ],
   "mcpServers": "./.mcp.json",
-  "documentationUrl": "https://crawlbrulee.com/docs",
+  "documentationUrl": "https://crawlbrulee.com/docs/mcp/hosted",
   "supportUrl": "https://github.com/crawlbrulee/crawlbrulee-claude-plugin/issues",
   "privacyPolicyUrl": "https://crawlbrulee.com/legal/privacy-policy",
   "termsOfServiceUrl": "https://crawlbrulee.com/legal/terms-and-conditions"

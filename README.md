@@ -4,7 +4,7 @@
 
 **web scraping for AI agents & developers.**
 
-the [crawlbrulee](https://crawlbrulee.com) plugin for Claude Code and Cowork. one call turns any
+the crawlbrulee plugin for Claude Code and Cowork. one call turns any
 url into clean markdown, screenshots, metadata and links, or just the values you name by css
 selector, and maps a site's urls.
 
@@ -34,8 +34,8 @@ then run `/mcp`, pick `crawlbrulee` and sign in. no account yet? sign up at
 ## other agents
 
 writing code against the crawlbrulee api, or using Cursor, Codex, Gemini and other
-skills-aware agents? the developer skills (the api, the cli, the sdks) live in
-[crawlbrulee-skills](https://github.com/crawlbrulee/crawlbrulee-skills).
+skills-aware agents? the developer skills (the api, the cli, the sdks) live in the
+`crawlbrulee/crawlbrulee-skills` repository on GitHub.
 
 ## what gets sent, and where
 
@@ -44,11 +44,11 @@ skills-aware agents? the developer skills (the api, the cli, the sdks) live in
 - screenshots and pdfs come back as signed links on `cdn.crawlbrulee.com` that expire 24 hours after the scrape.
 - we keep scrape, map and screenshot results only so caching works, and delete them no later than 90 days after they're created.
 
-[privacy policy](https://crawlbrulee.com/legal/privacy-policy) · [data processing agreement](https://crawlbrulee.com/legal/dpa)
+[privacy policy](https://crawlbrulee.com/legal/privacy-policy)
 
 ## docs
 
-[crawlbrulee.com/docs](https://crawlbrulee.com/docs) · [hosted mcp server](https://crawlbrulee.com/docs/mcp/hosted)
+[hosted mcp server](https://crawlbrulee.com/docs/mcp/hosted)
 
 ## license
 

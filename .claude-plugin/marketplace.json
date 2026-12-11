@@ -2,7 +2,7 @@
   "name": "crawlbrulee",
   "owner": {
     "name": "crawlbrulee",
-    "url": "https://crawlbrulee.com"
+    "url": "https://crawlbrulee.com/docs/mcp/hosted"
   },
   "description": "web scraping for AI agents & developers: the crawlbrulee tools and skills for Claude.",
   "plugins": [
@@ -11,12 +11,12 @@
       "displayName": "crawlbrulee",
       "source": "./",
       "description": "web scraping for AI agents. turn any web page into clean markdown, a screenshot, a pdf or just the values you name, list a site's pages, and find the ones that changed.",
-      "version": "2.0.2",
+      "version": "2.0.3",
       "author": {
         "name": "crawlbrulee",
-        "url": "https://crawlbrulee.com"
+        "url": "https://crawlbrulee.com/docs/mcp/hosted"
       },
-      "homepage": "https://crawlbrulee.com",
+      "homepage": "https://crawlbrulee.com/docs/mcp/hosted",
       "repository": "https://github.com/crawlbrulee/crawlbrulee-claude-plugin",
       "license": "Apache-2.0",
       "category": "development",
